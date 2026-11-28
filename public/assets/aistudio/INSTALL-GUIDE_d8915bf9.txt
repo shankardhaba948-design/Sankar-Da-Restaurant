@@ -1,0 +1,11 @@
+SANKAR DA RESTAURANT MANAGER — CLOUD SYNC SETUP
+
+1) Supabase Dashboard → SQL Editor → New Query.
+2) Open SUPABASE_SETUP.sql in this ZIP, copy all SQL, paste into New Query, then click Run.
+3) Supabase Dashboard → Authentication → Users → Add user. Create an owner email/password. In Authentication → Settings, disable public sign-ups so unknown people cannot create accounts.
+4) Deploy ALL files in this ZIP together to your existing HTTPS Cloudflare Pages site, replacing old files.
+5) Open app → Owner login → Settings → Supabase Online Backup & Sync.
+6) Enter the Supabase Auth email/password from step 3 → Connect / Sync Now.
+7) On another device, open the same app and connect using the same Supabase Auth account.
+
+IMPORTANT: The publishable key is intended for browser use. Never put a Supabase service_role/secret key in this app. Cloud data requires Supabase Auth. Existing local Owner/Staff login is separate from Supabase Auth. This first version stores one shared restaurant-state record; avoid simultaneous editing on multiple devices because the latest save can overwrite an earlier save. Export regular backups.

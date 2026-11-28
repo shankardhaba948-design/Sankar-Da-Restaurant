@@ -1,0 +1,6 @@
+{
+  "name": "Sankar Da Restaurant Manager",
+  "description": "Pure Veg Restaurant POS, Table Billing, Kitchen Queue, Staff Ledger, Expenses, Reports & Cloud Sync Manager",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
